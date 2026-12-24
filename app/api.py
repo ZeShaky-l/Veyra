@@ -5,7 +5,7 @@ from pydantic import BaseModel
 from src.generate_strategy import generate_dashboard
 import os
 
-app = FastAPI(title="Chispa GTM Strategy Generator")
+app = FastAPI(title="Veyra GTM Strategy Generator")
 
 # ✅ Add CORS middleware here
 app.add_middleware(

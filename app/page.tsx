@@ -6,7 +6,7 @@ import { IconArrowDown } from "@tabler/icons-react";
 import { useRef } from "react";
 
 export default function Home() {
-  const chispaText = "Chispa".split("");
+  const veyraText = "Veyra".split("");
 
   const painPointRef = useRef<HTMLElement>(null);
 
@@ -34,7 +34,7 @@ export default function Home() {
             animate="visible"
             transition={{ delay: 1.8 }}
           >
-            {chispaText.map((letter, idx) => (
+            {veyraText.map((letter, idx) => (
               <motion.span
                 key={idx}
                 className="inline-block"
