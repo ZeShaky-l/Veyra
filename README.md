@@ -1,8 +1,6 @@
-# Chispa
+# Veyra
 
-![Chispa Banner](public/chispa-banner.png)
-
-**Chispa** is an advanced AI-powered Go-to-Market (GTM) strategy platform designed for early-stage founders. It synthesizes fragmented insights, market data, and product details into structured, actionable guidance using cutting-edge AI—all wrapped in a stunning, high-performance interface.
+**Veyra** is an advanced AI-powered Go-to-Market (GTM) strategy platform designed for early-stage founders. It synthesizes fragmented insights, market data, and product details into structured, actionable guidance using cutting-edge AI—all wrapped in a stunning, high-performance interface.
 
 ## 🚀 Features
 
@@ -40,8 +38,8 @@ Before running the project, ensure you have the following installed:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/chispa-web.git
-cd chispa-web
+git clone https://github.com/yourusername/Veyra-web.git
+cd Veyra-web
 ```
 
 ### 2. Frontend Setup
@@ -85,7 +83,7 @@ The application will be available at `http://localhost:3000`.
 ## 📂 Project Structure
 
 ```bash
-c:\chispa-web\
+c:\Veyra-web\
 ├── app/                 # Next.js App Router pages & API routes
 ├── components/          # React components (UI, Visuals)
 ├── public/              # Static assets (images, fonts)
